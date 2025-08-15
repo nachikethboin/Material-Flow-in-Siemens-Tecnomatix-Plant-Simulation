@@ -2,4 +2,4 @@
 
 for more info:
 
-blog: 
+blog: https://nachiboin.blogspot.com/2025/08/material-flow-in-siemens-tecnomatix.html
